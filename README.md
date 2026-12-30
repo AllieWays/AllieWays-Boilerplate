@@ -30,3 +30,9 @@ AllieWays standardizes on **`uv`-managed Python 3.12**:
 - Shared lightweight scripting venv: `G:\Repositories\AllieWays\.venv`
 - Keep packaging/sidecar repos isolated in their own `.venv` (e.g. `FO4-Keybind-Studio\.venv`, `mo2-sidecar-venv`).
 
+## Release Changelog Standard
+
+Every AllieWays repository maintains a root `CHANGELOG.md` (Keep a Changelog + SemVer). Before pushing any `v*` release tag:
+1. Move unreleased changes into a dated `[X.Y.Z] - YYYY-MM-DD` section (including any upgrade/breaking notes, e.g. renamed DLLs).
+2. Mirror the release entry into the mod's Nexus BBCode in `AllieWays-Brand\nexus\mods\`.
+
