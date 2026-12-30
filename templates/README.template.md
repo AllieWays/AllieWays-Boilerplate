@@ -25,6 +25,12 @@
 # Document exact toolchain + preset command
 ```
 
+## Recommended Mods
+- **[Mod Name](https://www.nexusmods.com/...)** — Why it pairs well with this mod.
+
+## Credits & Inspiration
+- **[Upstream Library / Mod](https://github.com/...)** — What was used or inspired this project.
+
 ## License
 See `LICENSE`.
 
